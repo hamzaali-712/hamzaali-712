@@ -33,11 +33,9 @@
   </g>
   <text x="70" y="70" class="m lbl">// OPERATOR PROFILE · ONLINE</text>
   <text x="68" y="142" class="m" font-size="64" font-weight="700" fill="#fafafa" letter-spacing="3" filter="url(#g)">HAMZA ALI</text>
-  <text x="70" y="188" class="m lbl">ROLE</text><text x="170" y="188" class="m val">Co-Founder &amp; Full-Stack Eng @ Looponics</text>
-  <text x="70" y="222" class="m lbl">BASE</text><text x="170" y="222" class="m val" style="fill:#a1a1aa">BS SE @ COMSATS Wah · Lahore, PK</text>
-  <g class="m lbl">
-    <text x="70" y="274">ML</text><text x="290" y="274">WEB</text><text x="510" y="274">SEC</text>
-  </g>
+  <text x="70" y="188" class="m lbl">ROLE</text><text x="170" y="188" class="m val">Co-Founder &amp; Full-Stack Engineer @ Looponics</text>
+  <text x="70" y="222" class="m lbl">BASE</text><text x="170" y="222" class="m val" style="fill:#a1a1aa">Software Engineering @ COMSATS · Lahore, Pakistan</text>
+  <g class="m lbl"><text x="100" y="256">MACHINE LEARNING</text><text x="330" y="256">WEB DEVELOPMENT</text><text x="550" y="256">SECURITY</text></g>
   <rect x="100" y="266" width="160" height="6" fill="#27272a"/><rect class="bar" x="100" y="266" width="140" height="6"/>
   <rect x="330" y="266" width="160" height="6" fill="#27272a"/><rect class="bar b2" x="330" y="266" width="128" height="6"/>
   <rect x="550" y="266" width="160" height="6" fill="#27272a"/><rect class="bar b3" x="550" y="266" width="112" height="6"/>

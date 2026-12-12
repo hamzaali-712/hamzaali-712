@@ -9,38 +9,42 @@
   <a href="./Hamza_Ali_Resume.pdf"><img src="./assets/icons/resume.svg" height="44" alt="Resume" /></a>
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2600&pause=900&color=A1A1AA&center=true&vCenter=true&width=620&lines=%3E+building+AI-powered+SaaS+%40+Looponics;%3E+applied+ML+%C2%B7+data+pipelines+%C2%B7+full-stack;%3E+research%3A+GenAI+%26+neurocognition+for+HRM" alt="Typing status" />
-</p>
-
 ```text
-┌─ STATUS ─────────────────────────────────────────────────────────────────┐
-│  ROLE   Co-Founder & Full-Stack Engineer · Looponics                     │
-│  STUDY  BS Software Engineering · COMSATS Wah · 2024 – 2028 · CGPA 3.41  │
-│  BASE   Lahore, Pakistan                    LANG   English · Urdu        │
-│  OPEN   SWE / AI internships · freelance builds · research collabs       │
-└──────────────────────────────────────────────────────────────────────────┘
+┌─ STATUS ───────────────────────────────────────────────────────────────────┐
+│  ROLE     Co-Founder & Full-Stack Engineer · Looponics                     │
+│  STUDY    Bachelor of Science in Software Engineering                      │
+│           COMSATS University Islamabad, Wah Campus · 2024 – 2028           │
+│           Cumulative Grade Point Average 3.41 / 4.00                       │
+│  BASE     Lahore, Pakistan                                                 │
+│  SPEAKS   English · Urdu                                                   │
+│  OPEN TO  Software engineering and AI internships                          │
+│           freelance projects · research collaborations                     │
+└────────────────────────────────────────────────────────────────────────────┘
 ```
 
 #### ▣ BRIEF
 
-Software Engineering student focused on applied AI and practical software. I build and evaluate ML workflows, analyse data, and ship full-stack products from requirements to deployment. I like structured problem-solving and reliable solutions.
+Software Engineering student focused on applied AI and practical software. I build and evaluate machine learning workflows, analyse data, and ship full-stack products from requirements to deployment. I like structured problem-solving and reliable solutions.
 
 #### ▣ TIMELINE
 
 ```text
-2026.11 ─●─ Co-Founder & Full-Stack Engineer ...... Looponics
-         │   web & mobile apps · AI-powered SaaS · workflow automation
-2026.09 ─●─ General Member ........................ GDG on Campus · CUI Wah
-2026.07 ─○─ Machine Learning Intern (Jul–Sep) ..... FlyRank AI · Remote
-         │   SEO content-analysis pipelines · feature engineering · GSC + GA4
-2025.12 ─○─ Project Management Trainee ............ Saint Louis Univ × Excelerate
-         │   planning · scheduling · stakeholder comms · ClickUp
-   ──   ─○─ Research Assistant .................... Independent research
-         │   4-layer ML framework: NLP · SEM · EEG · GenAI exposure → HRM
+2026.11 ─●─ Co-Founder & Full-Stack Engineer ........ Looponics
+         │   web & mobile apps · AI-powered software-as-a-service · workflow automation
+2026.09 ─●─ General Member .......................... Google Developer Groups on Campus
+         │   COMSATS University Islamabad, Wah Campus
+2026.07 ─○─ Machine Learning Intern (July–September)  FlyRank AI · Remote
+         │   search engine optimization content-analysis pipelines · feature engineering
+         │   Google Search Console + Google Analytics 4 data
+2025.12 ─○─ Project Management Trainee .............. Saint Louis University × Excelerate
+         │   planning · scheduling · stakeholder communication · ClickUp
+   ──   ─○─ Research Assistant ...................... Independent research
+         │   four-layer machine learning framework: natural language processing
+         │   · structural equation modeling · electroencephalography
+         │   · generative AI exposure → human resource management
          │   manuscript in preparation
-2024.09 ─●─ BS Software Engineering ............... COMSATS University, Wah
-2023.10 ─○─ Event Management ...................... Khwarazmi Science Mela
+2024.09 ─●─ Bachelor of Science, Software Engineering  COMSATS University Islamabad, Wah
+2023.10 ─○─ Event Management ........................ Khwarazmi Science Mela
 ```
 
 <sub>● ongoing · ○ completed</sub>
@@ -72,14 +76,18 @@ Software Engineering student focused on applied AI and practical software. I bui
 
 #### ▣ RESEARCH
 
-<img src="./assets/cards/research.svg" width="100%" alt="Research — Social Media, Generative AI and Neurocognition for HRM. Four-layer ML framework: NLP, psychometric SEM, EEG, GenAI exposure. Manuscript in preparation." />
+<img src="./assets/cards/research.svg" width="100%" alt="Research — Social Media, Generative AI and Neurocognition for Human Resource Management. Four-layer machine learning framework: natural language processing, structural equation modeling, electroencephalography, generative AI exposure. Manuscript in preparation." />
 
 ```text
-TITLE    Social Media, Generative AI & Neurocognition for HRM
+TITLE    Social Media, Generative AI & Neurocognition for Human Resource Management
 ROLE     Research Assistant · independent research project
-METHOD   4-layer ML framework → NLP · psychometric SEM · EEG · GenAI exposure
-GOAL     link social-media and GenAI use to psychological and
-         neurocognitive outcomes, with implications for HRM
+METHOD   four-layer machine learning framework
+         1 natural language processing of social-media text
+         2 psychometric structural equation modeling
+         3 electroencephalography (brain activity) measures
+         4 generative AI exposure
+GOAL     link social-media and generative AI use to psychological and
+         neurocognitive outcomes, with implications for human resource management
 STATUS   manuscript in preparation · Python · Google Colab
 ```
 
@@ -94,7 +102,7 @@ STATUS   manuscript in preparation · Python · Google Colab
   <img src="https://img.shields.io/badge/SQL-18181b?style=flat-square&logo=postgresql&logoColor=e4e4e7" alt="SQL" />
 </p>
 
-<sub><code>AI / ML</code></sub>
+<sub><code>ARTIFICIAL INTELLIGENCE / MACHINE LEARNING</code></sub>
 <p>
   <img src="https://img.shields.io/badge/Machine%20Learning-27272a?style=flat-square&logo=tensorflow&logoColor=e4e4e7" alt="Machine Learning" />
   <img src="https://img.shields.io/badge/scikit--learn-27272a?style=flat-square&logo=scikitlearn&logoColor=e4e4e7" alt="scikit-learn" />
@@ -140,13 +148,13 @@ STATUS   manuscript in preparation · Python · Google Colab
 [★] HACKDATA V2 ..................... 1st Runner-Up
 [·] Mind-to-Machine (MTM) 2026 ...... Hackathon
 [·] Global Hackathon Vibe Coding .... 2026
-[·] Mega Code War 4.0 ............... HITECH
+[·] Mega Code War 4.0 ............... HITEC University
 [·] HACKDATA V1
 ```
 
 ```text
 [✓] Python for Everybody Specialization ......... University of Michigan
-[✓] GenAI Powered Data Analytics Job Simulation . Tata
+[✓] Generative AI Powered Data Analytics Job Simulation · Tata
 [✓] Project Initiation: Starting a Successful Project
 ```
 
@@ -160,12 +168,6 @@ STATUS   manuscript in preparation · Python · Google Colab
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=hamzaali-712&show_icons=true&hide_border=true&bg_color=0a0a0a&title_color=fafafa&icon_color=a1a1aa&text_color=d4d4d8&ring_color=e4e4e7&count_private=true" alt="GitHub stats" />
   <img height="165" src="https://streak-stats.demolab.com/?user=hamzaali-712&hide_border=true&background=0a0a0a&ring=fafafa&fire=d4d4d8&currStreakLabel=fafafa&sideLabels=a1a1aa&dates=71717a&currStreakNum=fafafa&sideNums=e4e4e7&stroke=27272a" alt="GitHub streak" />
 </p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hamzaali-712/hamzaali-712/output/github-snake-gray.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hamzaali-712/hamzaali-712/output/github-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/hamzaali-712/hamzaali-712/output/github-snake-gray.svg" width="100%" />
-</picture>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=hamzaali-712&color=3f3f46&style=flat-square&label=PROFILE+VIEWS" alt="Profile views" />

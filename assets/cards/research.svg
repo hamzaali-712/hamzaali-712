@@ -41,21 +41,20 @@
 </defs>
 <rect x="1" y="1" width="878" height="278" rx="16" fill="#0a0a0a" stroke="#27272a"/>
 <text x="40" y="54" class="mono eyebrow">RESEARCH · INDEPENDENT PROJECT</text>
-<text x="38" y="104" class="sans title" style="font-size:35px" filter="url(#soft)">Social × GenAI</text>
+<text x="38" y="104" class="sans title" style="font-size:33px" filter="url(#soft)">Social × Gen AI</text>
 <text x="40" y="138" class="sans tag">How social media and generative AI</text>
 <text x="40" y="160" class="sans tag">use shape psychological and</text>
 <text x="40" y="182" class="sans tag">neurocognitive outcomes at work.</text>
 <rect x="40" y="198" width="65" height="26" rx="13" class="chip"/><text x="72" y="215" text-anchor="middle" class="mono chipt">Python</text>
 <rect x="112.8" y="198" width="106" height="26" rx="13" class="chip"/><text x="166" y="215" text-anchor="middle" class="mono chipt">Google Colab</text>
-<rect x="226.39999999999998" y="198" width="44" height="26" rx="13" class="chip"/><text x="249" y="215" text-anchor="middle" class="mono chipt">NLP</text>
-<rect x="278.79999999999995" y="198" width="44" height="26" rx="13" class="chip"/><text x="301" y="215" text-anchor="middle" class="mono chipt">SEM</text>
-<rect x="40" y="232" width="44" height="26" rx="13" class="chip"/><text x="62" y="249" text-anchor="middle" class="mono chipt">EEG</text>
+<rect x="40" y="232" width="106" height="26" rx="13" class="chip"/><text x="93" y="249" text-anchor="middle" class="mono chipt">Neuroscience</text>
+<rect x="153.6" y="232" width="112" height="26" rx="13" class="chip"/><text x="210" y="249" text-anchor="middle" class="mono chipt">Psychometrics</text>
 <rect x="350" y="28" width="502" height="224" rx="12" class="panel"/>
-<g class="pulse" style="animation-delay:0.0s"><rect x="372" y="196" width="250" height="32" rx="7" class="blk" stroke="#3f3f46"/><text x="386" y="216" class="mono lbl" style="fill:#d4d4d8">L1  NLP · social-media text</text></g>
-<g class="pulse" style="animation-delay:0.6s"><rect x="372" y="154" width="250" height="32" rx="7" class="blk" stroke="#3f3f46"/><text x="386" y="174" class="mono lbl" style="fill:#d4d4d8">L2  Psychometric SEM</text></g>
-<g class="pulse" style="animation-delay:1.2s"><rect x="372" y="112" width="250" height="32" rx="7" class="blk" stroke="#3f3f46"/><text x="386" y="132" class="mono lbl" style="fill:#d4d4d8">L3  EEG · neurocognition</text></g>
-<g class="pulse" style="animation-delay:1.8s"><rect x="372" y="70" width="250" height="32" rx="7" class="blk" stroke="#3f3f46"/><text x="386" y="90" class="mono lbl" style="fill:#d4d4d8">L4  GenAI exposure</text></g>
+<g class="pulse" style="animation-delay:0.0s"><rect x="372" y="196" width="250" height="32" rx="7" class="blk" stroke="#3f3f46"/><text x="386" y="216" class="mono lbl" style="fill:#d4d4d8">L1  Natural language processing</text></g>
+<g class="pulse" style="animation-delay:0.6s"><rect x="372" y="154" width="250" height="32" rx="7" class="blk" stroke="#3f3f46"/><text x="386" y="174" class="mono lbl" style="fill:#d4d4d8">L2  Structural equation modeling</text></g>
+<g class="pulse" style="animation-delay:1.2s"><rect x="372" y="112" width="250" height="32" rx="7" class="blk" stroke="#3f3f46"/><text x="386" y="132" class="mono lbl" style="fill:#d4d4d8">L3  Electroencephalography</text></g>
+<g class="pulse" style="animation-delay:1.8s"><rect x="372" y="70" width="250" height="32" rx="7" class="blk" stroke="#3f3f46"/><text x="386" y="90" class="mono lbl" style="fill:#d4d4d8">L4  Generative AI exposure</text></g>
 <path class="flow" d="M622 212 C680 212 680 140 720 140 M622 170 C670 170 680 140 720 140 M622 128 C670 128 680 140 720 140 M622 86 C680 86 680 140 720 140" fill="none" stroke="#71717a" stroke-width="1.5"/>
-<rect x="720" y="112" width="114" height="56" rx="9" fill="url(#acc)" filter="url(#glow)"/><text x="777" y="136" text-anchor="middle" class="mono lblb" style="fill:#09090b">HRM</text><text x="777" y="152" text-anchor="middle" class="mono lbl" style="fill:#18181b">outcomes</text>
-<text x="372" y="56" class="mono lbl">four-layer ML framework</text><text x="834" y="56" text-anchor="end" class="mono lblb">manuscript in preparation</text>
+<rect x="720" y="112" width="114" height="56" rx="9" fill="url(#acc)" filter="url(#glow)"/><text x="777" y="136" text-anchor="middle" class="mono lblb" style="fill:#09090b">Human Resource</text><text x="777" y="152" text-anchor="middle" class="mono lbl" style="fill:#18181b">Management</text>
+<text x="372" y="56" class="mono lbl">four-layer machine learning framework</text><text x="834" y="56" text-anchor="end" class="mono lblb">manuscript in preparation</text>
 </svg>
