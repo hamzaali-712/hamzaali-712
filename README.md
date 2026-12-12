@@ -28,26 +28,7 @@ Software Engineering student focused on applied AI and practical software. I bui
 
 #### ▣ TIMELINE
 
-```text
-2026.11 ─●─ Co-Founder & Full-Stack Engineer ........ Looponics
-         │   web & mobile apps · AI-powered software-as-a-service · workflow automation
-2026.09 ─●─ General Member .......................... Google Developer Groups on Campus
-         │   COMSATS University Islamabad, Wah Campus
-2026.07 ─○─ Machine Learning Intern (July–September)  FlyRank AI · Remote
-         │   search engine optimization content-analysis pipelines · feature engineering
-         │   Google Search Console + Google Analytics 4 data
-2025.12 ─○─ Project Management Trainee .............. Saint Louis University × Excelerate
-         │   planning · scheduling · stakeholder communication · ClickUp
-   ──   ─○─ Research Assistant ...................... Independent research
-         │   four-layer machine learning framework: natural language processing
-         │   · structural equation modeling · electroencephalography
-         │   · generative AI exposure → human resource management
-         │   manuscript in preparation
-2024.09 ─●─ Bachelor of Science, Software Engineering  COMSATS University Islamabad, Wah
-2023.10 ─○─ Event Management ........................ Khwarazmi Science Mela
-```
-
-<sub>● ongoing · ○ completed</sub>
+<img src="./assets/cards/timeline.svg" width="100%" alt="Experience and education. Nov 2026–present: Co-Founder & Full-Stack Engineer, Looponics. Sep 2026–present: Research Co-Author, COMSATS University Islamabad, Digital Exposure and the Working Mind. Sep 2026–present: General Member, Google Developer Groups on Campus. Jul–Sep 2026: Machine Learning Intern, FlyRank AI. Dec 2025–Jan 2026: Project Management Trainee, Saint Louis University × Excelerate. Sep 2024–2028: Bachelor of Science in Software Engineering, COMSATS University Islamabad, Wah Campus. Oct 2023: Event Management, Khwarazmi Science Mela." />
 
 #### ▣ MISSIONS
 
@@ -76,20 +57,14 @@ Software Engineering student focused on applied AI and practical software. I bui
 
 #### ▣ RESEARCH
 
-<img src="./assets/cards/research.svg" width="100%" alt="Research — Social Media, Generative AI and Neurocognition for Human Resource Management. Four-layer machine learning framework: natural language processing, structural equation modeling, electroencephalography, generative AI exposure. Manuscript in preparation." />
+<img src="./assets/cards/research.svg" width="100%" alt="Research paper: Digital Exposure and the Working Mind. Co-author, manuscript in preparation. Methods: natural language processing, structural equation modelling and electroencephalography modelling." />
 
-```text
-TITLE    Social Media, Generative AI & Neurocognition for Human Resource Management
-ROLE     Research Assistant · independent research project
-METHOD   four-layer machine learning framework
-         1 natural language processing of social-media text
-         2 psychometric structural equation modeling
-         3 electroencephalography (brain activity) measures
-         4 generative AI exposure
-GOAL     link social-media and generative AI use to psychological and
-         neurocognitive outcomes, with implications for human resource management
-STATUS   manuscript in preparation · Python · Google Colab
-```
+**Digital Exposure and the Working Mind** · Co-author · *manuscript in preparation*
+<br><sub>COMSATS University Islamabad · with a professor · September 2026 – present (5th semester)</sub>
+
+- Developed the complete codebase for the study.
+- Ran all computational experiments: natural language processing (NLP), structural equation modelling (SEM) and electroencephalography (EEG) modelling.
+- Built with Python and Google Colab.
 
 #### ▣ LOADOUT
 

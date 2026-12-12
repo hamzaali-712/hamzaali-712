@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="752" viewBox="0 0 880 752">
+<defs>
+  <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+    <feGaussianBlur stdDeviation="2" result="a"/><feGaussianBlur stdDeviation="5" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="a"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="soft" x="-10%" y="-30%" width="120%" height="160%">
+    <feGaussianBlur stdDeviation="5" result="b"/><feComponentTransfer in="b" result="c"><feFuncA type="linear" slope="0.55"/></feComponentTransfer>
+    <feMerge><feMergeNode in="c"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#52525b"/><stop offset="1" stop-color="#d4d4d8"/></linearGradient>
+  <linearGradient id="rail" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4d4d8"/><stop offset="1" stop-color="#27272a"/></linearGradient>
+  <style>
+    .sans{font-family:'Segoe UI',Inter,'Helvetica Neue',Arial,sans-serif}
+    .mono{font-family:'JetBrains Mono',Consolas,'Courier New',monospace}
+    .eyebrow{font-size:12px;letter-spacing:3px;fill:#a1a1aa;font-weight:600}
+    .date{font-size:12px;fill:#a1a1aa}
+    .now{font-size:10px;letter-spacing:2px;fill:#fafafa;font-weight:700}
+    .role{font-size:17px;font-weight:600;fill:#fafafa}
+    .org{font-size:12px;fill:#d4d4d8}
+    .desc{font-size:13.5px;fill:#a1a1aa}
+    .lbl{font-size:11px;fill:#a1a1aa}
+    .lblb{font-size:11px;fill:#fafafa;font-weight:700}
+    .chip{fill:none;stroke:#3f3f46}
+    .chipt{font-size:11px;fill:#a1a1aa}
+    .blk{fill:#141416;stroke:#3f3f46}
+    .draw{stroke-dasharray:1000;stroke-dashoffset:1000;animation:draw 2.4s cubic-bezier(.4,0,.2,1) .2s forwards}
+    @keyframes draw{to{stroke-dashoffset:0}}
+    .in{opacity:0;animation:in .7s ease-out forwards}
+    @keyframes in{to{opacity:1}}
+    .beat{transform-box:fill-box;transform-origin:center;animation:beat 2.2s ease-in-out infinite}
+    @keyframes beat{0%,100%{opacity:.25;transform:scale(1)}50%{opacity:.9;transform:scale(1.6)}}
+    .pulse{animation:pulse 2.4s ease-in-out infinite}
+    @keyframes pulse{0%,100%{opacity:.5}50%{opacity:1}}
+    .flow{stroke-dasharray:6 6;animation:flow 1.2s linear infinite}
+    @keyframes flow{to{stroke-dashoffset:-12}}
+  </style>
+</defs>
+<rect x="1" y="1" width="878" height="750" rx="16" fill="#0a0a0a" stroke="#27272a"/>
+<text x="40" y="50" class="mono eyebrow">EXPERIENCE · EDUCATION</text>
+<g class="mono lbl"><circle cx="660" cy="46" r="4" fill="#fafafa"/><text x="672" y="50">ongoing</text><circle cx="760" cy="46" r="4" fill="#0a0a0a" stroke="#a1a1aa" stroke-width="1.5"/><text x="772" y="50">completed</text></g>
+<line x1="172" y1="92" x2="172" y2="694" stroke="#27272a" stroke-width="2"/>
+<line class="draw" x1="172" y1="92" x2="172" y2="694" stroke="url(#rail)" stroke-width="2" pathLength="1000"/>
+<g><text x="150" y="97" text-anchor="end" class="mono date">NOV 2026</text><text x="150" y="115" text-anchor="end" class="mono now">– PRESENT</text><text x="200" y="98" class="sans role">Co-Founder &amp; Full-Stack Engineer</text><text x="200" y="119" class="mono org">Looponics</text><text x="200" y="142" class="sans desc">Engineering agency building web and mobile apps, AI-powered software products and</text><text x="200" y="162" class="sans desc">workflow automation. Full-stack development and AI integration, from requirements to deployment.</text></g>
+<g><text x="150" y="207" text-anchor="end" class="mono date">SEP 2026</text><text x="150" y="225" text-anchor="end" class="mono now">– PRESENT</text><text x="200" y="208" class="sans role">Research Co-Author</text><text x="200" y="229" class="mono org">COMSATS University Islamabad · with a professor</text><text x="200" y="252" class="sans desc">“Digital Exposure and the Working Mind” (manuscript in preparation). Built the complete codebase</text><text x="200" y="272" class="sans desc">and ran all computational experiments: language, structural-equation and brain-signal modelling.</text></g>
+<g><text x="150" y="317" text-anchor="end" class="mono date">SEP 2026</text><text x="150" y="335" text-anchor="end" class="mono now">– PRESENT</text><text x="200" y="318" class="sans role">General Member</text><text x="200" y="339" class="mono org">Google Developer Groups on Campus · COMSATS University Islamabad, Wah Campus</text></g>
+<g><text x="150" y="387" text-anchor="end" class="mono date">JUL 2026</text><text x="150" y="405" text-anchor="end" class="mono date">– SEP 2026</text><text x="200" y="388" class="sans role">Machine Learning Intern</text><text x="200" y="409" class="mono org">FlyRank AI · Remote</text><text x="200" y="432" class="sans desc">Search engine optimization content-analysis pipelines, feature engineering and baseline</text><text x="200" y="452" class="sans desc">model evaluation on Google Search Console and Google Analytics 4 data.</text></g>
+<g><text x="150" y="497" text-anchor="end" class="mono date">DEC 2025</text><text x="150" y="515" text-anchor="end" class="mono date">– JAN 2026</text><text x="200" y="498" class="sans role">Project Management Trainee</text><text x="200" y="519" class="mono org">Saint Louis University × Excelerate · Remote</text><text x="200" y="542" class="sans desc">Project planning, task scheduling, stakeholder communication and workflow management with ClickUp.</text></g>
+<g><text x="150" y="587" text-anchor="end" class="mono date">SEP 2024</text><text x="150" y="605" text-anchor="end" class="mono date">– 2028</text><text x="200" y="588" class="sans role">Bachelor of Science in Software Engineering</text><text x="200" y="609" class="mono org">COMSATS University Islamabad, Wah Campus</text><text x="200" y="632" class="sans desc">Cumulative grade point average 3.41 / 4.00.</text></g>
+<g><text x="150" y="677" text-anchor="end" class="mono date">OCT 2023</text><text x="200" y="678" class="sans role">Event Management</text><text x="200" y="699" class="mono org">Khwarazmi Science Mela · Crescent College, Lahore</text><text x="200" y="722" class="sans desc">Event and team coordination for a science education and innovation fair.</text></g>
+<circle class="beat" style="animation-delay:0.0s" cx="172" cy="92" r="7" fill="#fafafa" opacity=".3"/><circle cx="172" cy="92" r="5" fill="#fafafa" filter="url(#glow)"/>
+<circle class="beat" style="animation-delay:0.3s" cx="172" cy="202" r="7" fill="#fafafa" opacity=".3"/><circle cx="172" cy="202" r="5" fill="#fafafa" filter="url(#glow)"/>
+<circle class="beat" style="animation-delay:0.6s" cx="172" cy="312" r="7" fill="#fafafa" opacity=".3"/><circle cx="172" cy="312" r="5" fill="#fafafa" filter="url(#glow)"/>
+<circle cx="172" cy="382" r="5" fill="#0a0a0a" stroke="#a1a1aa" stroke-width="2"/>
+<circle cx="172" cy="492" r="5" fill="#0a0a0a" stroke="#a1a1aa" stroke-width="2"/>
+<circle class="beat" style="animation-delay:1.5s" cx="172" cy="582" r="7" fill="#fafafa" opacity=".3"/><circle cx="172" cy="582" r="5" fill="#fafafa" filter="url(#glow)"/>
+<circle cx="172" cy="672" r="5" fill="#0a0a0a" stroke="#a1a1aa" stroke-width="2"/>
+</svg>
