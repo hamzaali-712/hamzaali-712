@@ -54,7 +54,7 @@
 
 #### ▣ HONORS
 
-<img src="./assets/cards/honors.svg" width="100%" alt="Hackathons: HACKDATA V2 1st Runner-Up, Mind-to-Machine 2026, Global Hackathon Vibe Coding 2026, Mega Code War 4.0 at HITEC University, HACKDATA V1. Certificates: Python for Everybody Specialization (University of Michigan), Generative AI Powered Data Analytics Job Simulation (Tata), Project Initiation: Starting a Successful Project (Google)." />
+<img src="./assets/cards/honors.svg" width="100%" alt="Hackathons: HACKDATA V2 1st Runner-Up, Global Hackathon Vibe Coding 2026 14th of 200+ teams (international), NASCON 2026 at FAST University ranked 11th of 75 teams, Hack Day 2026 at UET Taxila, Mind-to-Machine 2026, Mega Code War 4.0 at HITEC University, HACKDATA V1. Certificates: Python for Everybody Specialization (University of Michigan), Generative AI Powered Data Analytics Job Simulation (Tata), Project Initiation: Starting a Successful Project (Google)." />
 
 #### ▣ TELEMETRY
 
