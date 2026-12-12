@@ -4,6 +4,8 @@
   <a href="https://github.com/hamzaali-712"><img src="./assets/icons/github.svg" height="44" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/hamza-ali-k712"><img src="./assets/icons/linkedin.svg" height="44" alt="LinkedIn" /></a>
   <a href="https://hamza-ali712-portfolio.vercel.app/"><img src="./assets/icons/portfolio.svg" height="44" alt="Portfolio" /></a>
+</p>
+<p align="center">
   <a href="https://www.looponics.tech/"><img src="./assets/icons/looponics.svg" height="44" alt="Looponics" /></a>
   <a href="mailto:hamzatalwarali712@gmail.com"><img src="./assets/icons/email.svg" height="44" alt="Email" /></a>
   <a href="./Hamza_Ali_Resume.pdf"><img src="./assets/icons/resume.svg" height="44" alt="Resume" /></a>
