@@ -1,0 +1,11 @@
+{
+  "type": "normal",
+  "backgroundColor": "#09090b",
+  "foregroundColor": "#e4e4e7",
+  "strongColor": "#fafafa",
+  "weakColor": "#71717a",
+  "radarColor": "#d4d4d8",
+  "contribColors": ["#18181b", "#3f3f46", "#71717a", "#a1a1aa", "#f4f4f5"],
+  "growingAnimation": true,
+  "fileName": "profile-gray-neon.svg"
+}

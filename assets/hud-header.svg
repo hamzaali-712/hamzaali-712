@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <filter id="g" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.5" result="a"/><feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="a"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e4e4e7" stop-opacity="0"/><stop offset="1" stop-color="#e4e4e7" stop-opacity="0.35"/>
+    </linearGradient>
+    <style>
+      .m{font-family:'JetBrains Mono',Consolas,monospace}
+      .lbl{fill:#71717a;font-size:13px;letter-spacing:3px}
+      .val{fill:#e4e4e7;font-size:18px}
+      .ring{fill:none;stroke:#3f3f46;stroke-width:1.5}
+      .corner{fill:none;stroke:#a1a1aa;stroke-width:2}
+      .bar{fill:#d4d4d8;transform-box:fill-box;transform-origin:left;animation:grow 2.4s cubic-bezier(.2,.8,.2,1) forwards;transform:scaleX(0)}
+      .b2{animation-delay:.25s}.b3{animation-delay:.5s}
+      @keyframes grow{to{transform:scaleX(1)}}
+      .blip{animation:blip 3s ease-out infinite}
+      @keyframes blip{0%,100%{opacity:0}10%{opacity:1}60%{opacity:0}}
+    </style>
+  </defs>
+  <rect width="1200" height="320" rx="14" fill="#0a0a0a"/>
+  <path class="corner" d="M24 64 V24 H64 M1136 24 H1176 V64 M1176 256 V296 H1136 M64 296 H24 V256"/>
+  <!-- radar -->
+  <g transform="translate(980 160)">
+    <circle class="ring" r="110"/><circle class="ring" r="72"/><circle class="ring" r="36"/>
+    <path d="M-110 0 H110 M0 -110 V110" stroke="#27272a"/>
+    <g><path d="M0 0 L110 0 A110 110 0 0 0 77.8 -77.8 Z" fill="url(#beam)"/>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="4s" repeatCount="indefinite"/></g>
+    <circle class="blip" cx="48" cy="-40" r="4" fill="#fafafa" filter="url(#g)"/>
+    <circle class="blip" cx="-60" cy="30" r="4" fill="#fafafa" filter="url(#g)" style="animation-delay:1.6s"/>
+  </g>
+  <text x="70" y="70" class="m lbl">// OPERATOR PROFILE · ONLINE</text>
+  <text x="68" y="142" class="m" font-size="64" font-weight="700" fill="#fafafa" letter-spacing="3" filter="url(#g)">HAMZA ALI</text>
+  <text x="70" y="188" class="m lbl">ROLE</text><text x="170" y="188" class="m val">Co-Founder &amp; Full-Stack Eng @ Looponics</text>
+  <text x="70" y="222" class="m lbl">BASE</text><text x="170" y="222" class="m val" style="fill:#a1a1aa">BS SE @ COMSATS Wah · Lahore, PK</text>
+  <g class="m lbl">
+    <text x="70" y="274">ML</text><text x="290" y="274">WEB</text><text x="510" y="274">SEC</text>
+  </g>
+  <rect x="100" y="266" width="160" height="6" fill="#27272a"/><rect class="bar" x="100" y="266" width="140" height="6"/>
+  <rect x="330" y="266" width="160" height="6" fill="#27272a"/><rect class="bar b2" x="330" y="266" width="128" height="6"/>
+  <rect x="550" y="266" width="160" height="6" fill="#27272a"/><rect class="bar b3" x="550" y="266" width="112" height="6"/>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="280" viewBox="0 0 880 280">
+<defs>
+  <filter id="soft" x="-10%" y="-30%" width="120%" height="160%">
+    <feGaussianBlur stdDeviation="5" result="b"/><feComponentTransfer in="b" result="c"><feFuncA type="linear" slope="0.55"/></feComponentTransfer>
+    <feMerge><feMergeNode in="c"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+    <feGaussianBlur stdDeviation="2" result="a"/><feGaussianBlur stdDeviation="6" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="a"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#52525b"/><stop offset="1" stop-color="#d4d4d8"/>
+  </linearGradient>
+  <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#52525b"/><stop offset="1" stop-color="#fafafa"/>
+  </linearGradient>
+  <style>
+    .sans{font-family:'Segoe UI',Inter,'Helvetica Neue',Arial,sans-serif}
+    .mono{font-family:'JetBrains Mono',Consolas,'Courier New',monospace}
+    .eyebrow{font-size:12px;letter-spacing:3px;fill:#a1a1aa;font-weight:600}
+    .title{font-size:46px;font-weight:700;fill:#fafafa}
+    .tag{font-size:16px;fill:#a1a1aa}
+    .chip{fill:none;stroke:#3f3f46}
+    .chipt{font-size:11px;fill:#a1a1aa}
+    .panel{fill:#0f0f11;stroke:#27272a}
+    .blk{fill:#18181b;stroke:#27272a}
+    .lbl{font-size:10px;fill:#a1a1aa}
+    .lblb{font-size:10px;fill:#fafafa;font-weight:700}
+    .day{font-size:11px;fill:#a1a1aa}
+    .fade{animation:fade 6s ease-in-out infinite}
+    @keyframes fade{0%,100%{opacity:.35}50%{opacity:1}}
+    .pulse{animation:pulse 2.4s ease-in-out infinite}
+    @keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+    .blink{animation:blink 1s steps(1) infinite}
+    @keyframes blink{50%{opacity:0}}
+    .grow{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:grow 2.6s cubic-bezier(.2,.8,.2,1) .3s forwards}
+    @keyframes grow{to{transform:scaleX(1)}}
+    .flow{stroke-dasharray:6 6;animation:flow 1.2s linear infinite}
+    @keyframes flow{to{stroke-dashoffset:-12}}
+  </style>
+</defs>
+<rect x="1" y="1" width="878" height="278" rx="16" fill="#0a0a0a" stroke="#27272a"/>
+<text x="40" y="54" class="mono eyebrow">CAMPUS RIDE COORDINATION</text>
+<text x="38" y="104" class="sans title" style="font-size:45px" filter="url(#soft)">UniRideSync</text>
+<text x="40" y="138" class="sans tag">Matches students heading the same</text>
+<text x="40" y="160" class="sans tag">way, so the commute stops waiting</text>
+<text x="40" y="182" class="sans tag">on fixed transport schedules.</text>
+<rect x="40" y="198" width="72" height="26" rx="13" class="chip"/><text x="76" y="215" text-anchor="middle" class="mono chipt">MongoDB</text>
+<rect x="119.6" y="198" width="72" height="26" rx="13" class="chip"/><text x="155" y="215" text-anchor="middle" class="mono chipt">Express</text>
+<rect x="199.2" y="198" width="58" height="26" rx="13" class="chip"/><text x="228" y="215" text-anchor="middle" class="mono chipt">React</text>
+<rect x="40" y="232" width="72" height="26" rx="13" class="chip"/><text x="76" y="249" text-anchor="middle" class="mono chipt">Node.js</text>
+<rect x="119.6" y="232" width="99" height="26" rx="13" class="chip"/><text x="169" y="249" text-anchor="middle" class="mono chipt">backend dev</text>
+<rect x="350" y="28" width="502" height="224" rx="12" class="panel"/>
+<g stroke="#18181b"><path d="M380 40 V240"/><path d="M404 40 V240"/><path d="M428 40 V240"/><path d="M452 40 V240"/><path d="M476 40 V240"/><path d="M500 40 V240"/><path d="M524 40 V240"/><path d="M548 40 V240"/><path d="M572 40 V240"/><path d="M596 40 V240"/><path d="M362 52 H620"/><path d="M362 76 H620"/><path d="M362 100 H620"/><path d="M362 124 H620"/><path d="M362 148 H620"/><path d="M362 172 H620"/><path d="M362 196 H620"/><path d="M362 220 H620"/></g>
+<path d="M384 214 C430 214 440 160 486 150 S560 120 600 70" fill="none" stroke="#3f3f46" stroke-width="4" stroke-linecap="round"/>
+<path class="flow" d="M384 214 C430 214 440 160 486 150 S560 120 600 70" fill="none" stroke="#d4d4d8" stroke-width="2"/>
+<circle cx="384" cy="214" r="6" fill="#0a0a0a" stroke="#d4d4d8" stroke-width="2"/><text x="394" y="206" text-anchor="start" class="mono lbl">Hostel</text>
+<circle cx="486" cy="150" r="6" fill="#0a0a0a" stroke="#d4d4d8" stroke-width="2"/><text x="496" y="142" text-anchor="start" class="mono lbl">Stop</text>
+<circle cx="600" cy="70" r="6" fill="#0a0a0a" stroke="#d4d4d8" stroke-width="2"/><text x="590" y="74" text-anchor="end" class="mono lbl">Campus</text>
+<circle r="6" fill="#fafafa" filter="url(#glow)"><animateMotion dur="4s" repeatCount="indefinite" path="M384 214 C430 214 440 160 486 150 S560 120 600 70"/></circle>
+<g class="pulse"><rect x="640" y="48" width="196" height="52" rx="8" fill="#141416" stroke="#d4d4d8"/><text x="654" y="69" class="mono lblb">Hostel → Campus</text><text x="654" y="87" class="mono lbl">7:40 · 2 seats</text><text x="824" y="87" text-anchor="end" class="mono lblb">joined</text></g>
+<g><rect x="640" y="110" width="196" height="52" rx="8" fill="#141416" stroke="#27272a"/><text x="654" y="131" class="mono lblb">Town → Campus</text><text x="654" y="149" class="mono lbl">8:10 · 3 seats</text><text x="824" y="149" text-anchor="end" class="mono lbl">open</text></g>
+<g><rect x="640" y="172" width="196" height="52" rx="8" fill="#141416" stroke="#27272a"/><text x="654" y="193" class="mono lblb">Campus → City</text><text x="654" y="211" class="mono lbl">4:30 · 1 seat</text><text x="824" y="211" text-anchor="end" class="mono lbl">open</text></g>
+</svg>
