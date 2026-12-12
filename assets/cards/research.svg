@@ -40,7 +40,7 @@
 <text x="40" y="54" class="mono eyebrow">RESEARCH PAPER · CO-AUTHOR</text>
 <rect x="676" y="38" width="164" height="24" rx="12" fill="none" stroke="#a1a1aa"/><circle class="pulse" cx="692" cy="50" r="3.5" fill="#fafafa" filter="url(#glow)"/><text x="768" y="54" text-anchor="middle" class="mono lblb" style="font-size:10px;letter-spacing:1px">IN PREPARATION</text>
 <text x="38" y="104" class="sans" style="font-size:38px;font-weight:700;fill:#fafafa" filter="url(#soft)">Digital Exposure and the Working Mind</text>
-<text x="40" y="138" class="sans desc">Built the complete codebase and ran every computational experiment, with a professor at COMSATS.</text>
+<text x="40" y="138" class="sans desc">Developed the complete codebase and ran all computational experiments · with a professor at COMSATS · Sep 2026 – present</text>
 <text x="40" y="164" class="mono lbl">METHODS</text>
 <g class="pulse" style="animation-delay:0.0s"><rect x="40" y="178" width="196" height="58" rx="9" class="blk"/><text x="54" y="202" class="mono lblb">01</text><text x="78" y="202" class="sans" style="font-size:12.5px;fill:#fafafa;font-weight:600">Natural language</text><text x="78" y="219" class="sans" style="font-size:12.5px;fill:#fafafa;font-weight:600">processing</text></g>
 <g class="pulse" style="animation-delay:0.5s"><rect x="244" y="178" width="196" height="58" rx="9" class="blk"/><text x="258" y="202" class="mono lblb">02</text><text x="282" y="202" class="sans" style="font-size:12.5px;fill:#fafafa;font-weight:600">Structural equation</text><text x="282" y="219" class="sans" style="font-size:12.5px;fill:#fafafa;font-weight:600">modelling</text></g>

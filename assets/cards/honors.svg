@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="370" viewBox="0 0 880 370">
+<defs>
+  <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+    <feGaussianBlur stdDeviation="2" result="a"/><feGaussianBlur stdDeviation="5" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="a"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <style>
+    .sans{font-family:'Segoe UI',Inter,'Helvetica Neue',Arial,sans-serif}
+    .mono{font-family:'JetBrains Mono',Consolas,'Courier New',monospace}
+    .eyebrow{font-size:12px;letter-spacing:3px;fill:#a1a1aa;font-weight:600}
+    .key{font-size:11px;letter-spacing:2px;fill:#71717a;font-weight:600}
+    .val{font-size:15px;fill:#fafafa;font-weight:600}
+    .sub{font-size:13.5px;fill:#a1a1aa}
+    .chipr{fill:#141416;stroke:#27272a}
+    .chipt{font-size:13px;fill:#e4e4e7}
+    .hl{fill:#18181b;stroke:#d4d4d8}
+    .pulse{animation:pulse 2.4s ease-in-out infinite}
+    @keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+    .sweep{animation:sweep 6s ease-in-out infinite}
+    @keyframes sweep{0%{transform:translateX(-200px)}60%,100%{transform:translateX(1100px)}}
+  </style>
+  <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fafafa" stop-opacity="0"/><stop offset=".5" stop-color="#fafafa" stop-opacity=".06"/><stop offset="1" stop-color="#fafafa" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="878" height="368" rx="16" fill="#0a0a0a" stroke="#27272a"/>
+<rect class="sweep" x="0" y="1" width="160" height="368" fill="url(#shine)"/>
+<text x="40" y="50" class="mono eyebrow">HONORS · CERTIFICATES</text>
+<text x="40" y="88" class="mono key">HACKATHONS</text>
+<text x="470" y="88" class="mono key">CERTIFICATES</text>
+<line x1="450" y1="76" x2="450" y2="352" stroke="#27272a"/>
+<rect class="pulse" x="32" y="100" width="396" height="46" rx="9" fill="#18181b" stroke="#d4d4d8"/>
+<g transform="translate(52 122)"><path d="M0-7 2 -2 7.5 -2 3 1.5 4.7 7 0 3.6 -4.7 7 -3 1.5 -7.5 -2 -2 -2Z" fill="#fafafa" filter="url(#glow)"/></g><text x="70" y="120" class="sans val">HACKDATA V2</text><text x="70" y="139" class="sans sub">1st Runner-Up</text>
+<g transform="translate(52 172)"><circle r="3.5" fill="none" stroke="#a1a1aa" stroke-width="1.5"/></g><text x="70" y="170" class="sans val">Mind-to-Machine (MTM) 2026</text><text x="70" y="189" class="sans sub">Hackathon</text>
+<g transform="translate(52 222)"><circle r="3.5" fill="none" stroke="#a1a1aa" stroke-width="1.5"/></g><text x="70" y="220" class="sans val">Global Hackathon Vibe Coding</text><text x="70" y="239" class="sans sub">2026</text>
+<g transform="translate(52 272)"><circle r="3.5" fill="none" stroke="#a1a1aa" stroke-width="1.5"/></g><text x="70" y="270" class="sans val">Mega Code War 4.0</text><text x="70" y="289" class="sans sub">HITEC University</text>
+<g transform="translate(52 322)"><circle r="3.5" fill="none" stroke="#a1a1aa" stroke-width="1.5"/></g><text x="70" y="320" class="sans val">HACKDATA V1</text><text x="70" y="339" class="sans sub">Participant</text>
+<g transform="translate(482 118)"><rect x="-8" y="-8" width="16" height="16" rx="4" fill="none" stroke="#a1a1aa" stroke-width="1.5"/><path d="M-4 0l3 3 5-6" fill="none" stroke="#fafafa" stroke-width="1.8"/></g><text x="502" y="123" class="sans val">Python for Everybody Specialization</text><text x="502" y="143" class="sans sub">University of Michigan</text>
+<g transform="translate(482 182)"><rect x="-8" y="-8" width="16" height="16" rx="4" fill="none" stroke="#a1a1aa" stroke-width="1.5"/><path d="M-4 0l3 3 5-6" fill="none" stroke="#fafafa" stroke-width="1.8"/></g><text x="502" y="187" class="sans val">Generative AI Powered Data Analytics</text><text x="502" y="207" class="sans sub">Job Simulation · Tata</text>
+<g transform="translate(482 246)"><rect x="-8" y="-8" width="16" height="16" rx="4" fill="none" stroke="#a1a1aa" stroke-width="1.5"/><path d="M-4 0l3 3 5-6" fill="none" stroke="#fafafa" stroke-width="1.8"/></g><text x="502" y="251" class="sans val">Project Initiation: Starting a Successful Project</text><text x="502" y="271" class="sans sub">Google</text>
+</svg>

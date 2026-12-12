@@ -9,22 +9,9 @@
   <a href="./Hamza_Ali_Resume.pdf"><img src="./assets/icons/resume.svg" height="44" alt="Resume" /></a>
 </p>
 
-```text
-┌─ STATUS ───────────────────────────────────────────────────────────────────┐
-│  ROLE     Co-Founder & Full-Stack Engineer · Looponics                     │
-│  STUDY    Bachelor of Science in Software Engineering                      │
-│           COMSATS University Islamabad, Wah Campus · 2024 – 2028           │
-│           Cumulative Grade Point Average 3.41 / 4.00                       │
-│  BASE     Lahore, Pakistan                                                 │
-│  SPEAKS   English · Urdu                                                   │
-│  OPEN TO  Software engineering and AI internships                          │
-│           freelance projects · research collaborations                     │
-└────────────────────────────────────────────────────────────────────────────┘
-```
+#### ▣ ABOUT
 
-#### ▣ BRIEF
-
-Software Engineering student focused on applied AI and practical software. I build and evaluate machine learning workflows, analyse data, and ship full-stack products from requirements to deployment. I like structured problem-solving and reliable solutions.
+<img src="./assets/cards/about.svg" width="100%" alt="About: Software Engineering student focused on applied AI and practical software. Role: Co-Founder & Full-Stack Engineer at Looponics. Study: Bachelor of Science in Software Engineering, COMSATS University Islamabad, Wah Campus, 2024–2028. Grade 3.41 / 4.00. Based in Lahore, Pakistan. Languages: English, Urdu. Open to software engineering and AI internships, freelance projects and research collaborations." />
 
 #### ▣ TIMELINE
 
@@ -59,79 +46,13 @@ Software Engineering student focused on applied AI and practical software. I bui
 
 <img src="./assets/cards/research.svg" width="100%" alt="Research paper: Digital Exposure and the Working Mind. Co-author, manuscript in preparation. Methods: natural language processing, structural equation modelling and electroencephalography modelling." />
 
-**Digital Exposure and the Working Mind** · Co-author · *manuscript in preparation*
-<br><sub>COMSATS University Islamabad · with a professor · September 2026 – present (5th semester)</sub>
-
-- Developed the complete codebase for the study.
-- Ran all computational experiments: natural language processing (NLP), structural equation modelling (SEM) and electroencephalography (EEG) modelling.
-- Built with Python and Google Colab.
-
 #### ▣ LOADOUT
 
-<sub><code>LANGUAGES</code></sub>
-<p>
-  <img src="https://img.shields.io/badge/Python-18181b?style=flat-square&logo=python&logoColor=e4e4e7" alt="Python" />
-  <img src="https://img.shields.io/badge/C++-18181b?style=flat-square&logo=cplusplus&logoColor=e4e4e7" alt="C++" />
-  <img src="https://img.shields.io/badge/C-18181b?style=flat-square&logo=c&logoColor=e4e4e7" alt="C" />
-  <img src="https://img.shields.io/badge/Java-18181b?style=flat-square&logo=openjdk&logoColor=e4e4e7" alt="Java" />
-  <img src="https://img.shields.io/badge/SQL-18181b?style=flat-square&logo=postgresql&logoColor=e4e4e7" alt="SQL" />
-</p>
-
-<sub><code>ARTIFICIAL INTELLIGENCE / MACHINE LEARNING</code></sub>
-<p>
-  <img src="https://img.shields.io/badge/Machine%20Learning-27272a?style=flat-square&logo=tensorflow&logoColor=e4e4e7" alt="Machine Learning" />
-  <img src="https://img.shields.io/badge/scikit--learn-27272a?style=flat-square&logo=scikitlearn&logoColor=e4e4e7" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/Data%20Analysis-27272a?style=flat-square&logo=pandas&logoColor=e4e4e7" alt="Data Analysis" />
-</p>
-
-<sub><code>WEB / BACKEND</code></sub>
-<p>
-  <img src="https://img.shields.io/badge/HTML%2FCSS-3f3f46?style=flat-square&logo=html5&logoColor=e4e4e7" alt="HTML/CSS" />
-  <img src="https://img.shields.io/badge/Streamlit-3f3f46?style=flat-square&logo=streamlit&logoColor=e4e4e7" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/REST%20APIs-3f3f46?style=flat-square&logo=fastapi&logoColor=e4e4e7" alt="REST APIs" />
-</p>
-
-<sub><code>DATABASES</code></sub>
-<p>
-  <img src="https://img.shields.io/badge/SQL-18181b?style=flat-square&logo=mysql&logoColor=e4e4e7" alt="SQL" />
-  <img src="https://img.shields.io/badge/MS%20Access-18181b?style=flat-square&logo=microsoftaccess&logoColor=e4e4e7" alt="Microsoft Access" />
-  <img src="https://img.shields.io/badge/Firebase-18181b?style=flat-square&logo=firebase&logoColor=e4e4e7" alt="Firebase" />
-  <img src="https://img.shields.io/badge/Supabase-18181b?style=flat-square&logo=supabase&logoColor=e4e4e7" alt="Supabase" />
-</p>
-
-<sub><code>TOOLS</code></sub>
-<p>
-  <img src="https://img.shields.io/badge/Git-27272a?style=flat-square&logo=git&logoColor=e4e4e7" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-27272a?style=flat-square&logo=github&logoColor=e4e4e7" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS%20Code-27272a?style=flat-square&logo=vscodium&logoColor=e4e4e7" alt="VS Code" />
-  <img src="https://img.shields.io/badge/IntelliJ%20IDEA-27272a?style=flat-square&logo=intellijidea&logoColor=e4e4e7" alt="IntelliJ IDEA" />
-  <img src="https://img.shields.io/badge/ClickUp-27272a?style=flat-square&logo=clickup&logoColor=e4e4e7" alt="ClickUp" />
-  <img src="https://img.shields.io/badge/Antigravity-27272a?style=flat-square&logo=google&logoColor=e4e4e7" alt="Antigravity" />
-  <img src="https://img.shields.io/badge/Colab-27272a?style=flat-square&logo=googlecolab&logoColor=e4e4e7" alt="Google Colab" />
-</p>
-
-<sub><code>DEPLOYMENT</code></sub>
-<p>
-  <img src="https://img.shields.io/badge/Vercel-3f3f46?style=flat-square&logo=vercel&logoColor=e4e4e7" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Netlify-3f3f46?style=flat-square&logo=netlify&logoColor=e4e4e7" alt="Netlify" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-3f3f46?style=flat-square&logo=huggingface&logoColor=e4e4e7" alt="Hugging Face" />
-</p>
+<img src="./assets/cards/loadout.svg" width="100%" alt="Technical skills. Languages: Python, C++, C, Java, Dart, SQL. AI and machine learning: scikit-learn, data analysis, Jupyter. Web and mobile: Flutter, HTML/CSS, Streamlit, REST APIs. MERN stack: MongoDB, Express, React, Node.js. Databases: SQL, Microsoft Access, Firebase, Supabase. Tools: Git, GitHub, VS Code, IntelliJ IDEA, ClickUp, Antigravity, Google Colab. Deployment: Vercel, Netlify, Render, Hugging Face." />
 
 #### ▣ HONORS
 
-```text
-[★] HACKDATA V2 ..................... 1st Runner-Up
-[·] Mind-to-Machine (MTM) 2026 ...... Hackathon
-[·] Global Hackathon Vibe Coding .... 2026
-[·] Mega Code War 4.0 ............... HITEC University
-[·] HACKDATA V1
-```
-
-```text
-[✓] Python for Everybody Specialization ......... University of Michigan
-[✓] Generative AI Powered Data Analytics Job Simulation · Tata
-[✓] Project Initiation: Starting a Successful Project
-```
+<img src="./assets/cards/honors.svg" width="100%" alt="Hackathons: HACKDATA V2 1st Runner-Up, Mind-to-Machine 2026, Global Hackathon Vibe Coding 2026, Mega Code War 4.0 at HITEC University, HACKDATA V1. Certificates: Python for Everybody Specialization (University of Michigan), Generative AI Powered Data Analytics Job Simulation (Tata), Project Initiation: Starting a Successful Project (Google)." />
 
 #### ▣ TELEMETRY
 
