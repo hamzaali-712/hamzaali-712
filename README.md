@@ -69,4 +69,4 @@
   <img src="https://komarev.com/ghpvc/?username=hamzaali-712&color=3f3f46&style=flat-square&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
-<p align="center"><sub>▣ CHANNEL OPEN · hamzatalwarali712@gmail.com · <a href="https://www.linkedin.com/in/hamza-ali-k712">linkedin.com/in/hamza-ali-k712</a></sub></p>
+<p align="center"><sub> </a></sub></p>
