@@ -11,7 +11,7 @@
 
 #### ▣ ABOUT
 
-<img src="./assets/cards/about.svg" width="100%" alt="About: Software Engineering student focused on applied AI and practical software. Role: Co-Founder & Full-Stack Engineer at Looponics. Study: Bachelor of Science in Software Engineering, COMSATS University Islamabad, Wah Campus, 2024–2028. Grade 3.41 / 4.00. Based in Lahore, Pakistan. Languages: English, Urdu. Open to software engineering and AI internships, freelance projects and research collaborations." />
+<img src="./assets/cards/about.svg" width="100%" alt="About: Software Engineering student at COMSATS University Islamabad, Wah Campus, interested in software development, applied AI and problem-solving; experienced with Python, AI workflows, data analysis, full-stack development and software testing. Role: Co-Founder & Full-Stack Engineer at Looponics. Study: Bachelor of Science in Software Engineering, COMSATS University Islamabad, Wah Campus, 2024–2028. Grade 3.41 / 4.00. Based in Lahore, Pakistan. Languages: English, Urdu. Open to software engineering and AI internships, freelance projects and research collaborations." />
 
 #### ▣ TIMELINE
 
